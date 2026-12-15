@@ -1,3 +1,14 @@
+> [!NOTE]
+> **RawSLAM version.** This is the version of [JonathonLuiten/diff-gaussian-rasterization-w-depth](https://github.com/JonathonLuiten/diff-gaussian-rasterization-w-depth) modified for
+> [RawSLAM: Online HDR Gaussian SLAM from Linear Radiance](https://arxiv.org/abs/2609.20589) (3DV 2027),
+> so that it can render 16-bit linear HDR images. It is used by [RawSLAM-SplaTAM](https://github.com/marinaog/RawSLAM-SplaTAM).
+>
+> [Main repository](https://github.com/marinaog/RawSLAM) · [Paper](https://arxiv.org/abs/2609.20589) · [Project page](https://marinaog.github.io/RawSLAM/)
+>
+> The original README is below, unchanged.
+
+---
+
 
 This is a clone of https://github.com/graphdeco-inria/diff-gaussian-rasterization/tree/59f5f77e3ddbac3ed9db93ec2cfe99ed6c5d121d
 
